@@ -1,0 +1,1 @@
+{"incident_id": "6518e3bc-58ed-42b7-a561-9fbcf99660b2", "timestamp": "2026-12-14T04:03:10.521621+00:00", "breaches": [{"sev": "SEV2", "count": 1}, {"sev": "SEV3", "count": 1}, {"sev": "SEV1", "count": 1}], "db_health": {"can_connect": "PASS", "orders_table_exists": "PASS", "orders_rowcount": "3"}, "status": "OPEN"}
